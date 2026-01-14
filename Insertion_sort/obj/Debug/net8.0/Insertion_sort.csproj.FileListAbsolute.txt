@@ -1,0 +1,14 @@
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\bin\Debug\net8.0\Insertion_sort.exe
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\bin\Debug\net8.0\Insertion_sort.deps.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\bin\Debug\net8.0\Insertion_sort.runtimeconfig.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\bin\Debug\net8.0\Insertion_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\bin\Debug\net8.0\Insertion_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.AssemblyInfoInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.AssemblyInfo.cs
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.csproj.CoreCompileInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\refint\Insertion_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\Insertion_sort.genruntimeconfig.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Insertion_sort\obj\Debug\net8.0\ref\Insertion_sort.dll

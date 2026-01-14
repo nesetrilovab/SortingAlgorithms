@@ -1,0 +1,14 @@
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\bin\Debug\net8.0\Bubble_sort.exe
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\bin\Debug\net8.0\Bubble_sort.deps.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\bin\Debug\net8.0\Bubble_sort.runtimeconfig.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\bin\Debug\net8.0\Bubble_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\bin\Debug\net8.0\Bubble_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.AssemblyInfoInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.AssemblyInfo.cs
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.csproj.CoreCompileInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\refint\Bubble_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\Bubble_sort.genruntimeconfig.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Bubble_sort\obj\Debug\net8.0\ref\Bubble_sort.dll

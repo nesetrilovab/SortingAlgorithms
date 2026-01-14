@@ -1,0 +1,493 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\merge_sort\\mergesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|solutionrelative:merge_sort\\mergesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\heap_sort\\heapsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|solutionrelative:heap_sort\\heapsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\heap_sort\\heapsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|solutionrelative:heap_sort\\heapsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\heap_sort\\heapsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|solutionrelative:heap_sort\\heapsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\insertion_sort\\insertionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|solutionrelative:insertion_sort\\insertionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\bubble_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|solutionrelative:bubble_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\bubble_sort\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|solutionrelative:bubble_sort\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\quick_sort\\iterativequicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|solutionrelative:quick_sort\\iterativequicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\radix_sort\\radixsortnumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|solutionrelative:radix_sort\\radixsortnumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\quick_sort\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|solutionrelative:quick_sort\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\quick_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|solutionrelative:quick_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\selection_sort\\selectionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|solutionrelative:selection_sort\\selectionsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\radix_sort\\radixsortwords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|solutionrelative:radix_sort\\radixsortwords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\selection_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|solutionrelative:selection_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\radix_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62F8F49-0B20-4995-B31A-60F02EC57BD7}|Radix_sort\\Radix_sort.csproj|solutionrelative:radix_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\selection_sort\\selectionsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|solutionrelative:selection_sort\\selectionsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\insertion_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|solutionrelative:insertion_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\heap_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B63D3AF8-B901-4D90-8163-A6442ABFC5E4}|Heap_sort\\Heap_sort.csproj|solutionrelative:heap_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\insertion_sort\\insertionsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|solutionrelative:insertion_sort\\insertionsortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\bubble_sort\\bubblesortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|solutionrelative:bubble_sort\\bubblesortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\bubble_sort\\bubblesortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC16255D-2598-4E66-B49B-9FC7ED9E7863}|Bubble_sort\\Bubble_sort.csproj|solutionrelative:bubble_sort\\bubblesortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\merge_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|solutionrelative:merge_sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\quick_sort\\quicksortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|solutionrelative:quick_sort\\quicksortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\quick_sort\\quicksortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A631C0C-1F59-4531-BABA-0C0EAFA0DC0F}|Quick_sort\\Quick_sort.csproj|solutionrelative:quick_sort\\quicksortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\merge_sort\\mergesortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|solutionrelative:merge_sort\\mergesortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\merge_sort\\mergesortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FC08CAE-DD29-48B6-8EC7-C927DB8401C7}|Merge_sort\\Merge_sort.csproj|solutionrelative:merge_sort\\mergesortfilenumbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\selection_sort\\selectionsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D2AD4E8-17F4-4F2F-9FD7-CB4A79C85339}|Selection_sort\\Selection_sort.csproj|solutionrelative:selection_sort\\selectionsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|c:\\users\\ne\u0161et\u0159ilov\u00E1 barbora\\desktop\\solution_sorting\\insertion_sort\\insertionsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CC423B5-02BA-45EC-82A6-3BA610BEEBFD}|Insertion_sort\\Insertion_sort.csproj|solutionrelative:insertion_sort\\insertionsortfilewords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BubbleSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSort.cs",
+              "RelativeDocumentMoniker": "Bubble_sort\\BubbleSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSort.cs",
+              "RelativeToolTip": "Bubble_sort\\BubbleSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:10:48.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IterativeQuickSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\IterativeQuickSort.cs",
+              "RelativeDocumentMoniker": "Quick_sort\\IterativeQuickSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\IterativeQuickSort.cs",
+              "RelativeToolTip": "Quick_sort\\IterativeQuickSort.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwEAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T11:28:18.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Bubble_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\Program.cs",
+              "RelativeToolTip": "Bubble_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:10:26.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InsertionSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSort.cs",
+              "RelativeDocumentMoniker": "Insertion_sort\\InsertionSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSort.cs",
+              "RelativeToolTip": "Insertion_sort\\InsertionSort.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:39:02.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HeapSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSort.cs",
+              "RelativeDocumentMoniker": "Heap_sort\\HeapSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSort.cs",
+              "RelativeToolTip": "Heap_sort\\HeapSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:44:37.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HeapSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSortFileWords.cs",
+              "RelativeDocumentMoniker": "Heap_sort\\HeapSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSortFileWords.cs",
+              "RelativeToolTip": "Heap_sort\\HeapSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:45:59.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HeapSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Heap_sort\\HeapSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\HeapSortFileNumbers.cs",
+              "RelativeToolTip": "Heap_sort\\HeapSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:46:20.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MergeSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSort.cs",
+              "RelativeDocumentMoniker": "Merge_sort\\MergeSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSort.cs",
+              "RelativeToolTip": "Merge_sort\\MergeSort.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:02:24.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RadixSortNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\RadixSortNumbers.cs",
+              "RelativeDocumentMoniker": "Radix_sort\\RadixSortNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\RadixSortNumbers.cs",
+              "RelativeToolTip": "Radix_sort\\RadixSortNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:18:56.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuickSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSort.cs",
+              "RelativeDocumentMoniker": "Quick_sort\\QuickSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSort.cs",
+              "RelativeToolTip": "Quick_sort\\QuickSort.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAEwD8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:08:24.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Quick_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\Program.cs",
+              "RelativeToolTip": "Quick_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:08:07.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SelectionSort.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSort.cs",
+              "RelativeDocumentMoniker": "Selection_sort\\SelectionSort.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSort.cs",
+              "RelativeToolTip": "Selection_sort\\SelectionSort.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:47:12.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RadixSortWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\RadixSortWords.cs",
+              "RelativeDocumentMoniker": "Radix_sort\\RadixSortWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\RadixSortWords.cs",
+              "RelativeToolTip": "Radix_sort\\RadixSortWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:16:08.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Selection_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\Program.cs",
+              "RelativeToolTip": "Selection_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:07:01.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Insertion_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\Program.cs",
+              "RelativeToolTip": "Insertion_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:38:45.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Heap_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Heap_sort\\Program.cs",
+              "RelativeToolTip": "Heap_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:44:20.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Radix_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Radix_sort\\Program.cs",
+              "RelativeToolTip": "Radix_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:15:32.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SelectionSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Selection_sort\\SelectionSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSortFileNumbers.cs",
+              "RelativeToolTip": "Selection_sort\\SelectionSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:47:34.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InsertionSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Insertion_sort\\InsertionSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSortFileNumbers.cs",
+              "RelativeToolTip": "Insertion_sort\\InsertionSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:40:03.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BubbleSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Bubble_sort\\BubbleSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSortFileNumbers.cs",
+              "RelativeToolTip": "Bubble_sort\\BubbleSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:17:27.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "QuickSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSortFileWords.cs",
+              "RelativeDocumentMoniker": "Quick_sort\\QuickSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSortFileWords.cs",
+              "RelativeToolTip": "Quick_sort\\QuickSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:09:18.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BubbleSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSortFileWords.cs",
+              "RelativeDocumentMoniker": "Bubble_sort\\BubbleSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Bubble_sort\\BubbleSortFileWords.cs",
+              "RelativeToolTip": "Bubble_sort\\BubbleSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:16:56.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\Program.cs",
+              "RelativeDocumentMoniker": "Merge_sort\\Program.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\Program.cs",
+              "RelativeToolTip": "Merge_sort\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:02:11.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "QuickSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Quick_sort\\QuickSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Quick_sort\\QuickSortFileNumbers.cs",
+              "RelativeToolTip": "Quick_sort\\QuickSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:09:40.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MergeSortFileNumbers.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSortFileNumbers.cs",
+              "RelativeDocumentMoniker": "Merge_sort\\MergeSortFileNumbers.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSortFileNumbers.cs",
+              "RelativeToolTip": "Merge_sort\\MergeSortFileNumbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:03:23.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MergeSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSortFileWords.cs",
+              "RelativeDocumentMoniker": "Merge_sort\\MergeSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Merge_sort\\MergeSortFileWords.cs",
+              "RelativeToolTip": "Merge_sort\\MergeSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T12:02:58.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SelectionSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSortFileWords.cs",
+              "RelativeDocumentMoniker": "Selection_sort\\SelectionSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Selection_sort\\SelectionSortFileWords.cs",
+              "RelativeToolTip": "Selection_sort\\SelectionSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:46:31.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "InsertionSortFileWords.cs",
+              "DocumentMoniker": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSortFileWords.cs",
+              "RelativeDocumentMoniker": "Insertion_sort\\InsertionSortFileWords.cs",
+              "ToolTip": "C:\\Users\\Ne\u0161et\u0159ilov\u00E1 Barbora\\Desktop\\Solution_sorting\\Insertion_sort\\InsertionSortFileWords.cs",
+              "RelativeToolTip": "Insertion_sort\\InsertionSortFileWords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:39:33.177Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

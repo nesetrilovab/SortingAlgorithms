@@ -1,0 +1,14 @@
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\bin\Debug\net8.0\Quick_sort.exe
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\bin\Debug\net8.0\Quick_sort.deps.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\bin\Debug\net8.0\Quick_sort.runtimeconfig.json
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\bin\Debug\net8.0\Quick_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\bin\Debug\net8.0\Quick_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.AssemblyInfoInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.AssemblyInfo.cs
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.csproj.CoreCompileInputs.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\refint\Quick_sort.dll
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.pdb
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\Quick_sort.genruntimeconfig.cache
+C:\Users\Nešetřilová Barbora\Desktop\Solution_sorting\Quick_sort\obj\Debug\net8.0\ref\Quick_sort.dll
